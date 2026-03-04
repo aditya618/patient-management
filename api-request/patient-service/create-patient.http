@@ -1,0 +1,12 @@
+### POST request to create patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Aditya",
+  "email": "asd@sdf.sdf",
+  "address": "pune",
+  "dateOfBirth": "1997-09-21",
+  "registeredDate": "2026-02-21"
+}
+###
